@@ -1,0 +1,24 @@
+{
+  "name": "cmux-setup",
+  "version": "0.1.0",
+  "description": "cmux workspace auto-setup CLI with project registry and presets",
+  "type": "module",
+  "bin": {
+    "cmux-setup": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["cmux", "workspace", "cli", "developer-tools"],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "commander": "^13.0.0"
+  }
+}
